@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    font-family: sans-serif;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form{
+display: flex;
+flex-direction: column;
+gap: 20px;
+width: 350px;
+padding: 10px;
+}
+button{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: lawngreen;
+    color: white;
+    cursor: pointer;
+}
+button:hover{
+    background-color: brown;
+}
+h1{
+    color: lawngreen;
+    text-align: center;
+}
+input{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    outline-color: lawngreen;
+}
